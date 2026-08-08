@@ -1,0 +1,13 @@
+{
+  "name": "Gravity Dash",
+  "short_name": "Gravity Dash",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0B0E1A",
+  "theme_color": "#0B0E1A",
+  "orientation": "landscape",
+  "icons": [
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "adaptive-foreground-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
